@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Registration</title>
+  <link rel="stylesheet" href="styles/register.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Create your account</h1>
+    <p class="muted">Fill in your details to get started.</p>
+
+    <form id="registerForm" class="form" novalidate>
+
+      <div class="grid-2">
+        <div>
+          <label for="userName">User name</label>
+          <input
+            id="userName"
+            type="text"
+            required
+            placeholder="e.g., JohnDoe"
+          />
+        </div>
+
+        <div>
+          <label for="phoneNo">Phone number</label>
+          <input
+            id="phoneNo"
+            type="tel"
+            required
+            placeholder="+94 7X XXX XXXX"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input
+          id="email"
+          type="email"
+          required
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            required
+            placeholder="Minimum 6 characters"
+          />
+        </div>
+
+        <div>
+          <label for="confirmPassword">Confirm password</label>
+          <input
+            id="confirmPassword"
+            type="password"
+            required
+            placeholder="Re-enter password"
+          />
+        </div>
+      </div>
+
+      <div id="err" class="error" style="display:none;"></div>
+      <div id="ok" class="success" style="display:none;"></div>
+
+      <div class="row">
+        <button id="btnRegister" type="submit" data-label="SignUp">
+          Sign Up
+        </button>
+      </div>
+
+    </form>
+
+    <p class="help">
+      Already have an account?
+      <a href="index.html">Log in</a>
+    </p>
+  </div>
+
+  <!-- Scripts -->
+<script src="scripts/amazon-cognito-identity.min.js"></script>
+<script src="scripts/config.js"></script>
+<script src="scripts/api.js"></script>
+<script src="scripts/index.js"></script>
+
+</body>
+</html>

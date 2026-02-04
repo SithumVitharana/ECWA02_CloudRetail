@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Orders - CloudRetail</title>
+  <link rel="stylesheet" href="styles/orders.css"/>
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <a class="brand" href="home.html">CloudRetail</a>
+      <nav class="nav">
+        <a href="home.html">Home</a>
+        <a class="active" href="orders.html">Orders</a>
+        <a href="index.html">Logout</a>
+      </nav>
+    </header>
+
+    <h2 class="page-title">My Orders</h2>
+
+    <div id="banner" class="banner" style="display:none"></div>
+
+    <!-- Empty state -->
+    <section id="emptyState" class="empty" style="display:none">
+      <p>You have not placed any orders yet.</p>
+      <a class="btn" href="home.html">Start shopping</a>
+    </section>
+
+    <!-- Orders list -->
+    <section id="ordersWrap" class="grid" style="display:none">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Product</th>
+            <th class="center">Qty</th>
+            <th class="right">Price</th>
+            <th>Status</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="ordersTable"></tbody>
+      </table>
+    </section>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="scripts/amazon-cognito-identity.min.js"></script>
+  <script src="scripts/config.js"></script>
+  <script src="scripts/api.js"></script>
+  <script src="scripts/orders.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome back</h1>
+    <p class="muted">Sign in with your email and password.</p>
+
+
+    <form id="loginForm" class="form">
+      <div>
+        <label>Email</label>
+        <input id="email" type="email" required placeholder="you@example.com" />
+      </div>
+
+      <div>
+        <label>Password</label>
+        <input id="password" type="password" required placeholder="********" />
+      </div>
+
+      <div id="err" class="error"></div>
+      <div id="ok" class="success"></div>
+
+      <div class="row">
+        <button id="btnLogin" data-label="Login">Login</button>
+      </div>
+    </form>
+
+    <p class="help">
+      Don't have an account?
+      <a href="register.html">Sign Up</a>
+      ,
+    </p>
+    
+  </div>
+
+<script src="scripts/amazon-cognito-identity.min.js"></script>
+<script src="scripts/config.js"></script>
+<script src="scripts/api.js"></script>
+<script src="scripts/index.js"></script>
+
+</body>
+</html>

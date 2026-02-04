@@ -1,0 +1,210 @@
+:root{
+  --line:#e2e8f0;
+  --ink:#0f172a;
+  --bg:#f5f7fa;
+  --muted:#64748b;
+  --accent:#2563eb;
+  --ok:#16a34a;
+  --dark:#0b1220;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  color:var(--ink);
+  background:var(--bg);
+}
+
+/* =========================
+   LAYOUT
+   ========================= */
+
+.container{
+  width:100%;
+  max-width:1400px;    
+  margin:28px auto;
+  padding:0 24px;      
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 18px;
+  margin-bottom:20px;
+  box-shadow:0 6px 18px rgba(0,0,0,.05);
+}
+
+.brand{
+  font-weight:800;
+  text-decoration:none;
+  color:var(--dark);
+  font-size:18px;
+}
+
+.nav a{
+  margin-left:16px;
+  color:var(--dark);
+  text-decoration:none;
+  font-weight:500;
+}
+
+.nav a.active{
+  color:var(--accent);
+  font-weight:700;
+}
+
+.page-title{
+  margin:10px 2px 16px 2px;
+  font-size:22px;
+}
+
+/* =========================
+   STATES / CARDS
+   ========================= */
+.banner{
+  margin:14px 0;
+  padding:12px 14px;
+  border:1px solid #fecaca;
+  background:#fee2e2;
+  color:#991b1b;
+  border-radius:10px;
+}
+
+.empty{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:36px;
+  text-align:center;
+}
+
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:16px;
+  box-shadow:0 6px 18px rgba(0,0,0,.05);
+}
+
+.card-title{
+  margin:0 0 10px 0;
+  font-size:16px;
+}
+
+/* =========================
+   GRID
+   ========================= */
+.grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+
+/* =========================
+   TABLE
+   ========================= */
+.table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+}
+
+.table th,
+.table td{
+  padding:12px 14px;
+  border-bottom:1px solid var(--line);
+  font-size:14px;
+}
+
+.table th{
+  background:#f3f4f6;
+  text-align:left;
+  font-weight:700;
+}
+
+.center{
+  text-align:center;
+}
+
+.right{
+  text-align:right;
+}
+
+/* =========================
+   TEXT / FORM HELPERS
+   ========================= */
+.field{
+  margin:12px 0;
+}
+
+.radios{
+  display:grid;
+  gap:6px;
+}
+
+.small{
+  font-size:13px;
+}
+
+.muted{
+  color:var(--muted);
+}
+
+/* =========================
+   SUMMARY / BUTTONS
+   ========================= */
+.summary{
+  margin-top:14px;
+  border-top:1px dashed var(--line);
+  padding-top:14px;
+}
+
+.summary .row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:6px 0;
+}
+
+.summary .row.total{
+  font-size:18px;
+  font-weight:800;
+}
+
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.btn.primary{
+  background:var(--ok);
+  color:#fff;
+}
+
+.btn.secondary{
+  background:var(--dark);
+  color:#fff;
+}
+
+.actions{
+  display:flex;
+  gap:12px;
+  justify-content:flex-end;
+  margin-top:14px;
+}

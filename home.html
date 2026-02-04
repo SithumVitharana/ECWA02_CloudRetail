@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudRetail – Home</title>
+  <link rel="stylesheet" href="styles/home.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="nav-wrap">
+    <div class="nav">
+      <div class="nav-left">
+        <div class="brand">CloudRetail</div>
+
+        <input id="q" class="input"
+          placeholder="Search by product name…" />
+
+        <button id="btnSearch" class="btn">Search</button>
+        <button id="btnClear" class="btn-secondary">Clear</button>
+      </div>
+
+      <div class="nav-right">
+        <button class="btn-secondary" id="btnOrders">📦 Orders</button>
+        <a class="link" href="index.html">Logout</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-spacer"></div>
+
+  <!-- PRODUCTS -->
+  <div class="shell">
+    <div id="results" class="grid"></div>
+    <div id="msg" class="empty" style="display:none"></div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="scripts/amazon-cognito-identity.min.js"></script>
+  <script src="scripts/config.js"></script>
+  <script src="scripts/api.js"></script>
+  <script src="scripts/home.js"></script>
+
+</body>
+</html>
